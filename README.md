@@ -5,7 +5,7 @@
 <!--
 **len-rial/len-rial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.-->
 
-`I'm a data/backend engineer working in the civic tech space.`
+`I'm a data/backend engineer working in the civic tech space. I like to solve problems that improve access, convenience, safety, or daily quality of life for people.`
 
 💭 `Currently working through C# docs`
 
